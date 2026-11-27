@@ -1,0 +1,13 @@
+reportreport======== SERVER IS RUNNING ========
+The status today 2026-54-08/07/26 11:54:56  
+cpu is %:19.2
+ram is %:36.4
+disk is%:15.8======== SERVER IS RUNNING ========
+The status today 2026-55-08/07/26 11:55:19  
+cpu is %:15.0
+ram is %:36.5
+disk is%:15.8report======== SERVER IS RUNNING ========
+The status today 2026-57-08/07/26 11:57:06  
+cpu is %:20.3
+ram is %:35.9
+disk is%:15.8/n
