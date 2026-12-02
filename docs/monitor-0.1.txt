@@ -1,7 +1,99 @@
-#The proyect start good 
+# Homelab Project — Development Log
 
-library of python
-- psutil
-- datetime
+**Project:** ISP Server Monitor  
+**Environment:** Ubuntu Server Linux  
+**Language:** Python  
+**Library:** psutil  
+**Status:** In Development
 
-I make a simple monitor with the basic python but I'll continue develop that.
+## 1. Project Overview
+
+ISP Server Monitor is a personal homelab project designed to develop practical Linux system administration, Python programming, networking, and cloud engineering skills.
+
+The main objective is to build a monitoring system capable of collecting server performance metrics, detecting resource usage issues, and storing historical monitoring information.
+
+## 2. Work Completed
+
+### SSH Configuration
+- Configured SSH key authentication between my main Linux laptop and Ubuntu Server.
+- Created an SSH configuration alias to simplify server access.
+- Configured the connection using:
+
+```bash
+ssh homelab
+```
+
+### Python Server Monitoring
+
+Created an initial Python monitoring script using the `psutil` library.
+
+The script currently collects:
+
+- CPU utilization.
+- RAM utilization.
+- Disk utilization.
+- Current date and time.
+
+### Server Health Checks
+
+Implemented conditional statements (`if`, `elif`, `else`) to evaluate resource utilization.
+
+Current thresholds:
+
+| Resource | Low | Normal | High |
+|---|---:|---:|---:|
+| CPU | ≤65% | 66–84% | ≥85% |
+| RAM | ≤65% | 66–84% | ≥85% |
+| Disk | ≤65% | 66–84% | ≥85% |
+
+### Python Concepts Practiced
+
+- Variables and data types.
+- Functions and parameters.
+- Conditional statements.
+- Python modules and imports.
+- Date and time formatting.
+- System resource monitoring.
+- File handling fundamentals.
+
+## 3. Current Development Stage: Logging
+
+Started implementing a logging system to store monitoring information in a `server.log` file.
+
+The planned log format is:
+
+```text
+2026-12-02 14:00:00 | CPU: 20% | RAM: 45% | DISK: 16%
+2026-12-02 14:01:00 | CPU: 25% | RAM: 46% | DISK: 16%
+```
+
+Python file handling with append mode (`"a"`) is being used so new records can be added without overwriting previous information.
+
+**Status:** Implementation in progress. Logging output still needs verification.
+
+## 4. Next Development Goals
+
+1. Complete and test the logging functionality.
+2. Implement network traffic monitoring.
+3. Add resource usage alerts.
+4. Automate monitoring execution using Linux cron or systemd.
+5. Containerize the application using Docker.
+6. Develop a monitoring dashboard.
+7. Improve project documentation and testing.
+
+## 5. Skills Being Developed
+
+- Linux administration.
+- SSH and remote server management.
+- Python scripting.
+- Infrastructure monitoring.
+- Resource management.
+- Logging and automation.
+- Networking fundamentals.
+- Docker and containerization.
+
+## 6. Project Objective
+
+Build a practical infrastructure monitoring application that demonstrates foundational Cloud Engineering and DevOps skills through real-world Linux server administration and automation.
+
+**Learning approach:** Build, test, document, troubleshoot, and improve each component incrementally.
